@@ -41,5 +41,5 @@ Business intelligence and data visualisation: turning a raw sales table into KPI
 
 ---
 
-**Eslam Hassan** — Computer Science student (AI), Cairo, Egypt
+**Eslam Hassan** — AI Engineer, Cairo, Egypt
 [GitHub](https://github.com/eslamhassan1322) · [LinkedIn](https://www.linkedin.com/in/eslam-hassan-b36a76375)
