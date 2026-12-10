@@ -1,45 +1,45 @@
-# 🛒 Superstore Sales Analysis
+# 🛒 Superstore sales analysis
 
-This is a professional data analytics project where I analyzed real retail sales data using *Python, **Pandas, and **Power BI* to uncover valuable business insights.
+Retail sales analysis in Python with an interactive Power BI dashboard: where the revenue comes from, where the profit leaks, and what discounting actually does to the margin.
 
-## 👨‍💻 About Me
-*Eslam Hassan Abdelzaher Hassan*  
-📍 Data Analytics & AI Engineer  
-🎓 Faculty of Computer Science – Arab Open University, Egypt  
-📬 [LinkedIn Profile](https://www.linkedin.com/in/eslam-hassan-b36a76375)
+![Dashboard](Dashboard.png)
 
-## 🧰 Tools & Technologies
-- Python (Pandas, NumPy, Seaborn)
-- Power BI (Interactive Dashboards)
-- KPI Analysis & Business Reporting
-- Data Cleaning & Processing
+## 🧰 Tools
 
-## 📊 Project Objectives
-- Clean and preprocess Superstore sales data
-- Analyze sales, profit, discounts, and customer behavior
-- Build interactive Power BI dashboards
-- Provide clear, actionable business insights
+- **Python** — pandas, NumPy, Seaborn for cleaning, exploration and charts
+- **Power BI** — the interactive dashboard
+- **Analysis** — KPI design, profitability and discount analysis, business reporting
 
-## 📈 Key Insights
-- Top-selling categories and sub-categories
-- Most profitable regions and shipping modes
-- Discount effect on profit margin
-- Dynamic KPIs (Total Sales, Profit, Profit Margin%)
+## 📊 What the analysis answers
 
-## 📁 Project Files
-- superstore_analysis.ipynb – Python EDA code
-- superstore_dashboard.pbix – Power BI dashboard
-- superstore.csv – Original dataset (if allowed)
-- dashboard_preview.png – Dashboard screenshot
+- Which categories and sub-categories sell the most, and which actually make money
+- Which regions and shipping modes are most profitable
+- How discount level relates to profit margin
+- Dynamic KPIs: total sales, profit, profit margin %
 
-## 🧠 Outcome
-This project helped me enhance my skills in:
-- Business Intelligence
-- Data Visualization
-- Strategic KPI design
-- Technical storytelling using data
+## 📁 Files
+
+| File | What it is |
+| --- | --- |
+| `Superstore_Data_Analysis_Project.ipynb` | The Python analysis: loading, cleaning, exploration, charts |
+| `Superstore Project.pbix` | The Power BI dashboard |
+| `Dashboard.png` | Dashboard screenshot |
+| `README.md` | This file |
+
+The dataset is Kaggle's *Superstore* sales file; it is not committed here.
+
+## ▶️ Run the notebook
+
+```bash
+pip install pandas numpy seaborn matplotlib kagglehub jupyter
+jupyter notebook Superstore_Data_Analysis_Project.ipynb
+```
+
+## 🧠 What I took from it
+
+Business intelligence and data visualisation: turning a raw sales table into KPIs a manager can act on, and telling the story with a dashboard instead of a wall of charts.
 
 ---
 
-📬 For any questions, feedback, or collaboration:
-Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/eslam-hassan-b36a76375)
+**Eslam Hassan** — Computer Science student (AI), Cairo, Egypt
+[GitHub](https://github.com/eslamhassan1322) · [LinkedIn](https://www.linkedin.com/in/eslam-hassan-b36a76375)
